@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Winter Campaign Scene demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap">
+<style>body{margin:0;background:#f4f1ec;font-family:Outfit,sans-serif}main{max-width:1500px;margin:auto;padding:0 15px 40px}</style></head><body><main id="divCenterBlock"></main>
+<script src="scene.js"></script><script>
+/* Bitişten sonraki hali görmek için adrese ?after ekleyin */
+WinterScene.mount(document.querySelector('main'),{endsAt:location.search==='?after'?0:Date.now()+864e5});
+</script></body></html>
